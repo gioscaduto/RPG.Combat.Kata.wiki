@@ -13,16 +13,16 @@ Complete each iteration before reading the next one.
  * When damage received exceeds current Health, Health becomes 0 and the character dies
 
 3. A Character can Heal a Character.
- ○ Dead characters cannot be healed
- ○ Healing cannot raise health above 1000
+ * Dead characters cannot be healed
+ * Healing cannot raise health above 1000
 
 **Iteration Two**
 
 1. A Character cannot Deal Damage to itself.
 2. A Character can only Heal itself.
 3. When dealing damage:
- ○ If the target is 5 or more Levels above the attacker, Damage is reduced by 50%
- ○ If the target is 5 or more levels below the attacker, Damage is increased by 50%
+ * If the target is 5 or more Levels above the attacker, Damage is reduced by 50%
+ * If the target is 5 or more levels below the attacker, Damage is increased by 50%
 
 **Iteration Three**
 
@@ -34,7 +34,7 @@ Complete each iteration before reading the next one.
 **Iteration Four**
 
 1. Characters may belong to one or more Factions.
- ○ Newly created Characters belong to no Faction.
+  * Newly created Characters belong to no Faction.
 2. A Character may Join or Leave one or more Factions.
 3. Players belonging to the same Faction are considered Allies.
 4. Allies cannot Deal Damage to one another.
@@ -43,8 +43,8 @@ Complete each iteration before reading the next one.
 **Iteration Five**
 
 1. Characters can damage non-character things (props).
- ○ Anything that has Health may be a target
- ○ These things cannot be Healed and they do not Deal Damage
- ○ These things do not belong to Factions; they are neutral
- ○ When reduced to 0 Health, things are Destroyed
- ○ As an example, you may create a Tree with 2000 Health
+ * Anything that has Health may be a target
+ * These things cannot be Healed and they do not Deal Damage
+ * These things do not belong to Factions; they are neutral
+ * When reduced to 0 Health, things are Destroyed
+ * As an example, you may create a Tree with 2000 Health
